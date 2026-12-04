@@ -32,6 +32,8 @@
 	},
 	"files": [
 		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"!dist/package.json",
 		"README.md",
 		"LICENSE.md"
 	],
