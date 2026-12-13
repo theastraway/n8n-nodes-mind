@@ -1,6 +1,6 @@
 {
 	"name": "@astramindapp/n8n-nodes-mind",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n nodes for MIND: remember and query memory, manage to-dos and CRM contacts, and trigger on new to-dos.",
 	"license": "MIT",
 	"homepage": "https://github.com/theastraway/n8n-nodes-mind#readme",

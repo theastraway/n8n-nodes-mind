@@ -40,6 +40,8 @@ export class MindApi implements ICredentialType {
 		properties: {
 			headers: {
 				'X-API-Key': '={{$credentials.apiKey}}',
+				// Tells MIND which integration made the call (calls and users per integration). No user data.
+				'X-MIND-Client': '@astramindapp/n8n-nodes-mind@0.1.1',
 			},
 		},
 	};
